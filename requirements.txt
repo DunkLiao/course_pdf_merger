@@ -1,0 +1,2 @@
+selenium>=4.6
+pypdf>=3.0
